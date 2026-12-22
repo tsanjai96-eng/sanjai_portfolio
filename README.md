@@ -99,4 +99,4 @@ That's it. All text is in `src/data/portfolioData.ts`, all images are in `public
 The repository includes a GitHub Actions workflow that builds and deploys the site
 whenever you push to `main`. For the first deployment, set the repository's Pages
 source to **GitHub Actions** in **Settings → Pages**. The production build is
-configured for the `sanjai-portfolio` repository name.
+configured for the `sanjai_portfolio` repository name.
